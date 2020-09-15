@@ -7,7 +7,7 @@ Generates a TOTP value.
 - `digits`: *(Optional)* Number of TOTP digits to generate (defaults to 6).
 
 ### `totp.check(otp:string, seed:string[, period:number, length:number, skew:number]):boolean`
-Generates a TOTP value.
+Validates a TOTP value.
 - `otp`: TOTP value to check.
 - `seed`: A Base32-encoded seed.
 - `period`: *(Optional)* Length of time in seconds used to generate the TOTP (defaults to 30).
@@ -23,7 +23,7 @@ Generates a HOTP value.
 - `digits`: *(Optional)* Number of HOTP digits to generate (defaults to 6).
 
 ### `hotp.check(otp:string, counter:number, seed:string[, length:number, skew:number]):boolean`
-Generates a HOTP value.
+Validates a HOTP value.
 - `otp`: HOTP value to check.
 - `counter`: HOTP counter.
 - `seed`: A Base32-encoded seed.
@@ -32,6 +32,45 @@ Generates a HOTP value.
 
 ## YubiOTP
 
+### `yubiotp.validate(otp:string, id:number[, key:string, ]):boolean, number, table`
+TODO
+
+### `yubiotp.isValidOTP(otp:string):boolean`
+TODO
+
+### `yubiotp.getYubikeyID(otp:string):number`
+TODO
+
 ## ModHex
 
+### `modhex.encode(string:string):string`
+TODO
+
+### `modhex.decode(string:string):string`
+TODO
+
+### `modhex.encodeString(string:string):string`
+TODO
+
+### `modhex.decodeString(string:string):string`
+TODO
+
+### `modhex.encodeDecimal(number:number):string`
+TODO
+
+### `modhex.decodeDecimal(string:string):number`
+TODO
+
+### `modhex.isValidOTP(string:string):boolean`
+TODO
+
 ## Random
+
+### `rand.getRandomSeed():string`
+TODO
+
+### `rand.getRandomString(length:number):string`
+TODO
+
+### `rand.randomRange(min:number[, max:number):number`
+TODO
