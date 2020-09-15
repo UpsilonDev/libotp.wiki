@@ -5,6 +5,10 @@ Thank you for your interest in libotp, and welcome to the wiki!
  - [[Documentation|Documentation]]
  - [[Examples|Examples]]
 
+## Getting started
+
+Run `pastebin run kcsQjQMP` on a computer. This will download the latest libotp release straight from GitHub.
+
 ## Quickstart example
 
 ```lua
