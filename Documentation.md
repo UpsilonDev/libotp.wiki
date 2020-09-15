@@ -158,7 +158,7 @@ A lower-level and more barebones version of the OTP checker in YubiOTP. You shou
 Returns a boolean indicating if local validation is successful.
 
   - `otp`: YubiOTP token to validate.
-  - `strict`: Toggle strict mode. Strict mode is enable by default.
+  - `strict`: *(Optional)* Toggle strict mode. Strict mode is enable by default.
 
 ## Random
 
