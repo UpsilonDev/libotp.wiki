@@ -16,7 +16,7 @@
     - [modhex.decodeString()](#modhexdecodestringstrstringstring)
     - [modhex.encodeDecimal()](#modhexencodedecimalnumnumberstring)
     - [modhex.decodeDecimal()](#modhexdecodedecimalstrstringnumber)
-    - [modhex.isValidOTP()](#modhexisvalidotpstrstringboolean)
+    - [modhex.isValidOTP()](#modhexisvalidotpstrstring-strictbooleanboolean)
   - [Random](#random)
     - [rand.getRandomSeed()](#randgetrandomseedstring)
     - [rand.getRandomString()](#randgetrandomstringlengthnumberstring)
