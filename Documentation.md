@@ -40,7 +40,7 @@ Returns a string with the generated TOTP token. Length might vary depending on O
 
 Validates a TOTP token.
 
-Returns a boolean indicating if validation was sucessful.
+Returns a boolean indicating if validation was successful.
 
   - `otp`: TOTP token to check.
   - `seed`: A Base32-encoded seed.
@@ -64,7 +64,7 @@ Returns a string with the generated HOTP token. Length might vary depending on O
 
 Validates a HOTP token.
 
-Returns a boolean indicating if validation was sucessful.
+Returns a boolean indicating if validation was successful.
 
   - `otp`: HOTP token to check.
   - `counter`: HOTP counter.
@@ -76,14 +76,14 @@ Returns a boolean indicating if validation was sucessful.
 
 ### `yubiotp.validate(otp:string, id:number[, key:string, cfg:string]):boolean, number, table`
 
-Validates a YubiOTP token against YubiCloud. See [[YubiOTP]] for more info on getting an API key.
+Validates a YubiOTP token against YubiCloud. See [[YubiCloud]] for more info on getting an API key.
 
-Returns a boolean indicating if validation was sucessful, the error code if applicable, and a copy of the repsonse sent by YubiCloud.
+Returns a boolean indicating if validation was successful, the error code if applicable, and a copy of the response sent by YubiCloud.
 
   - `otp`: YubiOTP token to validate.
   - `id`: YubiCloud API ID.
   - `key`: *(Optional, but strongly recommended)* YubiCloud API private key in Base64.
-  - `cfg`: *(Optional)* Hexadecimal configuation. See [[Hexamode]] for more detail.
+  - `cfg`: *(Optional)* Hexadecimal configuration. See [[Hexamode]] for more detail.
 
 ### `yubiotp.isValidOTP(otp:string):boolean`
 
@@ -165,11 +165,11 @@ Returns a boolean indicating if local validation is successful.
 
 Generate a random Base32 HOTP/TOTP seed.
 
-Returns a string containg a random Base32 seed.
+Returns a string containing a random Base32 seed.
 
 ### `rand.getRandomString(length:number):string`
 
-Generate a random alphanumeric string. Pretty self-explainatory.
+Generate a random alphanumeric string. Pretty self-explanatory.
 
 Returns a random alphanumeric string. Who could have thought??
 
