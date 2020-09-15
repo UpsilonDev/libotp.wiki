@@ -83,7 +83,7 @@ Returns a boolean indicating if validation was sucessful, the error code if appl
   - `otp`: YubiOTP token to validate.
   - `id`: YubiCloud API ID.
   - `key`: *(Optional, but strongly recommended)* YubiCloud API private key in Base64.
-  - `cfg`: Hexadecimal configuation. See [[Hexamode]] for more detail.
+  - `cfg`: *(Optional)* Hexadecimal configuation. See [[Hexamode]] for more detail.
 
 ### `yubiotp.isValidOTP(otp:string):boolean`
 
@@ -153,7 +153,7 @@ Returns a number... are you getting it now?
 
 ### `modhex.isValidOTP(str:string):boolean`
 
-A lower-level and more barebones version of the OTP checker in YubiOTP. You should be using `yubiotp.isvalidOTP()` instead of this!
+A lower-level and more barebones version of the OTP checker in YubiOTP. You should be using `yubiotp.isValidOTP()` instead of this!
 
 Returns a boolean indicating if local validation is successful.
 
