@@ -6,8 +6,21 @@
     - [generate()](#hotpgeneratecounternumber-seedstring-digitsnumberstring)
     - [check()](#hotpgenerateseedstring-periodnumber-digitsnumberstring)
   - [YubiOTP](#yubiotp)
+    - [validate()](#yubiotpvalidateotpstring-idnumber-keystring-boolean-number-table)
+    - [isValidOTP()](#yubiotpisvalidotpotpstringboolean)
+    - [getYubikeyID()](#yubiotpgetyubikeyidotpstringnumber)
   - [ModHex](#modhex)
+    - [encode()](#modhexencodestrstringstring)
+    - [decode()](#modhexdecodestrstringstring)
+    - [encodeString()](#modhexencodestringstrstringstring)
+    - [decodeString()](#modhexdecodestringstrstringstring)
+    - [encodeDecimal()](#modhexencodedecimalnumnumberstring)
+    - [decodeDecimal()](#modhexdecodedecimalstrstringnumber)
+    - [isValidOTP()](#modhexisvalidotpstrstringboolean)
   - [Random](#random)
+    - [getRandomSeed()](#randgetrandomseedstring)
+    - [getRandomString()](#randgetrandomstringlengthnumberstring)
+    - [randomRange()](#randrandomrangeminnumber-maxnumbernumber)
 
 ***
 
