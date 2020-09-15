@@ -151,13 +151,14 @@ Returns a number... are you getting it now?
 
   - `str`: ModHex-encoded number represented as a string.
 
-### `modhex.isValidOTP(str:string):boolean`
+### `modhex.isValidOTP(str:string[, strict:boolean]):boolean`
 
 A lower-level and more barebones version of the OTP checker in YubiOTP. You should be using `yubiotp.isValidOTP()` instead of this!
 
 Returns a boolean indicating if local validation is successful.
 
   - `otp`: YubiOTP token to validate.
+  - `strict`: Toggle strict mode. Strict mode is enable by default.
 
 ## Random
 
