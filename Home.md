@@ -19,6 +19,7 @@ print("Your TOTP code is: " .. otp)
 
 -- Get TOTP code from user and validate it
 write("Enter TOTP code: ")
+
 if libotp.totp.check(read(), seed) then
   print("OTP is correct! :D")
 else
