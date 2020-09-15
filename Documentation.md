@@ -76,7 +76,7 @@ Returns a boolean indicating if validation was sucessful.
 
 ### `yubiotp.validate(otp:string, id:number[, key:string, cfg:string]):boolean, number, table`
 
-Validates a YubiOTP token against YubiCloud.
+Validates a YubiOTP token against YubiCloud. See [[YubiOTP]] for more info on getting an API key.
 
 Returns a boolean indicating if validation was sucessful, the error code if applicable, and a copy of the repsonse sent by YubiCloud.
 
