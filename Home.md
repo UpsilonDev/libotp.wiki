@@ -15,7 +15,7 @@ Run `pastebin run kcsQjQMP` on a computer. This will download the latest libotp 
 local libotp = require("libotp")
 
 -- Generate random OTP seed
-local secret = libotp.rand.getRandomSeed()
+local seed = libotp.rand.getRandomSeed()
 
 -- Generate and print TOTP code from secret
 local otp = libotp.totp.generate(seed)
