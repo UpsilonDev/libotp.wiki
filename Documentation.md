@@ -43,31 +43,31 @@ TODO
 
 ## ModHex
 
-### `modhex.encode(string:string):string`
+### `modhex.encode(str:string):string`
 TODO
 
-### `modhex.decode(string:string):string`
+### `modhex.decode(str:string):string`
 TODO
 
-### `modhex.encodeString(string:string):string`
+### `modhex.encodeString(str:string):string`
 TODO
 
-### `modhex.decodeString(string:string):string`
+### `modhex.decodeString(str:string):string`
 TODO
 
-### `modhex.encodeDecimal(number:number):string`
+### `modhex.encodeDecimal(num:number):string`
 TODO
 
-### `modhex.decodeDecimal(string:string):number`
+### `modhex.decodeDecimal(str:string):number`
 TODO
 
-### `modhex.isValidOTP(string:string):boolean`
+### `modhex.isValidOTP(str:string):boolean`
 TODO
 
 ## Random
 
 ### `rand.getRandomSeed():string`
-TODO
+Get a random Base32 HOTP/TOTP seed.
 
 ### `rand.getRandomString(length:number):string`
 TODO
