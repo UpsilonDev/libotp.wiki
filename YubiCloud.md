@@ -4,7 +4,7 @@ In order to communicate with the YubiCloud, you'll need an ID and a correspondin
 
 It is **strongly** recommend to get your own API key instead of using someone else's.
 
-You'll need to own a YubiKey that is enrolled to YubiCloud in order to obtain an API key. All YubiKeys are already enrolled at the factory, unless you removed the default configuration that it came with.
+You'll need to own a YubiKey that is enrolled to YubiCloud in order to obtain an API key. All YubiKeys sold are already enrolled at the factory, unless you removed the default configuration that it came with.
 
 ## Getting an API key
 1. Go to https://upgrade.yubico.com/getapikey/
